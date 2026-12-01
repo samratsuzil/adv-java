@@ -1,0 +1,4 @@
+Manifest-Version: 1.0
+
+Name: unit3/writing/TaskTimerBean.class
+Java-Bean: True
